@@ -11,7 +11,6 @@
 
   <!-- Top Mini Badges -->
   <p>
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
@@ -53,15 +52,68 @@ I enjoy solving real-world business problems using **SQL, MySQL, Excel, Power BI
 
 ---
 
-## 🚀 Featured Projects
+# 📈 GitHub Statistics
 
-### 1. [Bank Analytics Project](https://github.com/pavankumaryadathi/Bank_analytics_project)
-- **Tools:** SQL, Excel, Power BI, Tableau
-- **Overview:** End-to-end banking dataset analysis exploring loan performance, credit & debit cash flows, customer segmentation, and key risk metrics.
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=pavankumaryadathi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+</p>
 
-### 2. [Retail Sales Analytics Project](https://github.com/pavankumaryadathi/Retail_sales_pro)
-- **Tools:** MySQL, Power BI, DAX, Excel
-- **Overview:** Analyzed 50,000+ retail transactions using MySQL queries and an interactive Power BI star-schema dashboard to track revenue growth, category margins, and seasonal customer trends.
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=pavankumaryadathi&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumaryadathi&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pavankumaryadathi&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🏦 [Bank Analytics & Credit/Debit Analysis](https://github.com/pavankumaryadathi/Bank_analytics_project)
+
+- End-to-End Financial Analytics Project
+- SQL Queries & KPI Aggregation
+- Power BI Interactive Dashboards (DAX)
+- Tableau Visual Storytelling
+- Microsoft Excel Pivot Modeling
+- Credit vs. Debit Cash-Flow Analysis
+- Loan Performance & Risk Metrics
+- Executive Business Insights
+
+---
+
+## 🛒 [Retail Sales Analytics Project](https://github.com/pavankumaryadathi/Retail_sales_pro)
+
+- End-to-End Retail Analytics (50,000+ Transactions)
+- MySQL Data Cleaning & Aggregations
+- Star-Schema Data Modeling
+- Power BI Executive Dashboard
+- Custom DAX Measures & KPIs
+- Product Category & Margin Analysis
+- Regional & Seasonal Sales Trends
+- Git & GitHub
+
+---
+
+## 🚴 [Adventure Works Sales & BI Project](https://github.com/pavankumaryadathi/AdventureWorks_Dashboards_Group4)
+
+- End-to-End Business Intelligence Solution
+- Multi-Table SQL Joins & Validation
+- Power BI & Tableau Dashboards
+- Excel Power Query & Pivot Tables
+- Gross Profit & Cost Modeling
+- Global Territory & SKU Performance
+- Year-over-Year Trend Analysis
+- Executive Project Presentation
 
 ---
 
